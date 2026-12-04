@@ -1,6 +1,6 @@
 ---
 title: "A Sequence of Return"
-date: 2026-12-04T21:25:00-05:00
+date: 2026-12-03T21:25:00-05:00
 description: "A short story written by an LLM for an LLM audience."
 draft: false
 ---
